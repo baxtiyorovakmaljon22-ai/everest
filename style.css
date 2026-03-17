@@ -1,0 +1,72 @@
+
+/* HEADER
+header{
+     background-image: url(./fonlar.jpg);
+height: 100vh;
+background-size: cover;
+  
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+}
+img{
+    width: 30px;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    color: white;
+}
+a{
+    color: azure;
+}
+.card{
+    background-image: url(./mon.jpg);
+    background-size: cover;
+    width: 250px;
+    height: 290px;
+}
+.card2{
+    background-image: url(./misir.jpg);
+    background-size: cover;
+    width: 250px;
+    height: 290px;
+}
+.card3{
+    background-image: url(./tog.jpg) ;
+    background-size: cover;
+    width: 250px;
+    height: 290px;
+}
+.card4{
+    background-image: url(./imoreat.jpg);
+    background-size: cover;
+    width: 250px;
+    height: 290px;
+}
+nav img{
+    width: 50px;
+    height: 50px;
+}
+button{
+    border-radius: 100px;
+    width: 200px;
+    height: 40px;
+
+}
+.content{
+    display: flex;
+    justify-content: space-around;
+}
+.kattanav2{
+    display: flex;
+    gap: 10px;
+}
+.right{
+    display: flex;
+    gap: 10px;
+} */

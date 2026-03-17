@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    nav{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: black;
+        color: white;
+    }
+    a{
+        color: white;
+    }
+    nav ul{
+        display: flex;
+        gap: 30px;
+
+        list-style: none;
+    }
+    nav input{
+        width: 200px;
+        height: 30px;
+    }
+    nav button{
+        width: 100px;
+        height: 30px;
+        background-color: black;
+        color: white;
+        background: inherit;
+    }
+    .nav2{
+        background-color: blue;
+        color: white;
+        margin-top: 20px;
+    }
+    .nav3{
+        background-color: aliceblue;
+        color: black ;
+        margin-top: 20px;
+    }
+    .nav3 a{
+        color: black;
+        margin-top: 20px;
+    }
+</style>
+<body>
+    <header>
+        <nav>
+            <h1>Brand</h1>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Products</a></li>
+            </ul>
+            <div>
+                <input type="text" placeholder="Search">
+                <button>Search</button>
+            </div>
+        </nav>
+
+
+        <nav class="nav2">
+            <h1>Brand</h1>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Products</a></li>
+            </ul>
+            <div>
+                <input type="text" placeholder="Search">
+                <button>Search</button>
+            </div>
+
+
+        </nav>
+
+        <nav class="nav3">
+            <h1>Brand</h1>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Products</a></li>
+            </ul>
+            <div>
+                <input type="text" placeholder="Search">
+                <button style="color: blue;">Search</button>
+            </div>
+            
+        </nav>
+    </header>
+</body>
+</html>
